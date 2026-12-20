@@ -1,6 +1,6 @@
 NGO Community Health & Child Nutrition Dashboard
 
-An interactive Monitoring & Evaluation (M&E) Power BI dashboard designed to track child malnutrition screening, Mid-Upper Arm Circumference (MUAC) measurements, and immunization coverage across community clinics in Kangundo and Matungulu sub-counties.
+An interactive Monitoring and Evaluation (M&E) Power BI dashboard designed to track child malnutrition screening, Mid-Upper Arm Circumference (MUAC) measurements, and immunization coverage across community clinics in Kangundo and Matungulu sub-counties.
 
 Project Overview
 
@@ -13,7 +13,7 @@ Key Metrics Tracked
 • Severe Malnutrition Cases: 3 cases (30%) flagged for immediate therapeutic intervention, alongside 3 Moderate Risk (30%) and 4 Healthy (40%) screenings.
 • Child Vaccination Coverage: 70% vaccinated (7 of 10 children), highlighting a 30% immunization gap for community health worker follow-up.
 
-Tools & Technical Skills Demonstrated
+Tools and Technical Skills Demonstrated
 
 • Power BI Desktop: Interactive KPI cards, multi-row sub-county summaries, donut/bar visualizations, and dynamic sub_county filtering.
 • DAX (Data Analysis Expressions): Custom measures for severe malnutrition case counts (CALCULATE) and average MUAC calculations.
